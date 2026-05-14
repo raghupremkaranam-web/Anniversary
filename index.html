@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> 365 Days Of Loving You 💜 ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+
+body{
+  margin:0;
+  padding:0;
+  background:linear-gradient(-45deg,#050505,#14001f,#220033,#0b0b0b);
+background-size:400% 400%;
+animation:bg 10s ease infinite;
+  color:white;
+  font-family:'Poppins',sans-serif;
+  text-align:center;
+}
+
+.container{
+  .container{
+  padding:30px;
+  margin:30px auto;
+  width:85%;
+  max-width:900px;
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:30px;
+  backdrop-filter:blur(12px);
+  box-shadow:0 0 30px rgba(0,0,0,.5);
+}
+}
+
+h1{
+  color:#bb86fc;
+  font-size:50px;
+  text-shadow:0 0 20px purple;
+}
+
+img{
+ img{
+  width:260px;
+  border-radius:24px;
+  margin-top:20px;
+  box-shadow:0 0 30px rgba(147,51,234,.7);
+  transition:.4s;
+}
+}
+img:hover{
+  transform:scale(1.05);
+}
+
+button{
+  margin:10px;
+  padding:14px 24px;
+  border:none;
+  border-radius:14px;
+  background:rgba(147,51,234,.2);
+  backdrop-filter:blur(10px);
+  color:white;
+  cursor:pointer;
+  font-size:16px;
+  border:1px solid rgba(255,255,255,.1);
+  transition:.3s;
+}
+
+button:hover{
+  transform:translateY(-5px) scale(1.05);
+  box-shadow:0 0 25px #9333ea;
+  background:#9333ea;
+}
+
+
+.section{
+  display:none;
+  margin-top:30px;
+}
+
+#reasonText{
+  margin-top:20px;
+  color:#d8b4fe;
+}
+@keyframes bg{
+  0%{
+    background-position:0% 50%;
+  }
+
+  50%{
+    background-position:100% 50%;
+  }
+
+  100%{
+    background-position:0% 50%;
+  }
+}
+</style>
+</head>
+
+<body>
+<script>
+
+let password = prompt("Enter the secret password ❤️");
+
+if(password !== "chintupranu"){
+  document.body.innerHTML = "<h1 style='color:white;text-align:center;margin-top:20%;font-family:Poppins;'>Access Denied 💔</h1>";
+}
+
+</script>
+<div class="container">
+
+<h1>Happy Anniversary Kannamma ❤️</h1>
+
+<p>Every moment with you is special 💜</p>
+
+<img src="meandher.jpg" id="mainPic">
+
+<br>
+
+<button onclick="showMemories()">📸 Our Memories</button>
+
+<button onclick="showReasons()">❤️ Reasons I Love You</button>
+
+<button onclick="showSurprise()">👀 Secret Surprise</button>
+
+<div id="memories" class="section">
+<h2>📸 Our Memories</h2>
+
+<p>From strangers to forever 😭💜</p>
+
+<img src="pic.1.jpeg">
+<img src="pic.2.jpeg">
+
+</div>
+
+<div id="reasons" class="section">
+
+<h2>❤️ Reasons I Love You</h2>
+
+<button onclick="reason('smile')">Your Smile 😊</button>
+
+<button onclick="reason('voice')">Your Voice 🎶</button>
+
+<button onclick="reason('everything')">Everything(including pellams😜😁) 💜</button>
+
+<p id="reasonText"></p>
+
+</div>
+
+<div id="surprise" class="section">
+
+<h2>👀 Secret Surprise</h2>
+
+<p>
+No matter what happens,  
+I'll always choose you ❤️
+</p>
+
+</div>
+
+<h2 style="margin-top:50px;">
+Will you stay with me forever? ❤️
+</h2>
+
+<button onclick="yes()">YES ❤️</button>
+
+<button onclick="yes()">OF COURSE 😭</button>
+
+<button id="maybe">MAYBE 👀</button>
+
+</div>
+
+<script>
+
+function hideAll(){
+  document.getElementById("memories").style.display="none";
+  document.getElementById("reasons").style.display="none";
+  document.getElementById("surprise").style.display="none";
+}
+
+function showMemories(){
+  hideAll();
+  document.getElementById("memories").style.display="block";
+}
+
+function showReasons(){
+  hideAll();
+  document.getElementById("reasons").style.display="block";
+}
+
+function showSurprise(){
+  hideAll();
+  document.getElementById("surprise").style.display="block";
+}
+
+function reason(type){
+
+  let text="";
+
+  if(type=="smile"){
+    text="Your smile makes my whole day better ❤️";
+  }
+
+  else if(type=="voice"){
+    text="I can listen to your voice forever 🎶";
+  }
+
+  else{
+    text="Everything about you feels perfect 💜";
+  }
+
+  document.getElementById("reasonText").innerText=text;
+}
+
+function yes(){
+  alert("YAYYYY 😭❤️");
+}
+
+let maybe=document.getElementById("maybe");
+
+maybe.addEventListener("mouseover",()=>{
+
+  let x=Math.random()*200-100;
+  let y=Math.random()*200-100;
+
+  maybe.style.transform=`translate(${x}px,${y}px)`;
+
+});
+
+</script>
+
+</body>
+</html>
